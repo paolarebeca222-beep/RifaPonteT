@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rifa Ponte Triângulo</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Cabeçalho -->
+
+    <header class="topo">
+
+        <p class="subtitulo">
+            RIFA SOLIDÁRIA
+        </p>
+
+        <h1>
+            Ponte Triângulo
+        </h1>
+
+        <p class="descricao">
+            550 números disponíveis
+        </p>
+
+        <h2>
+            Valor: <span>R$ 10,00</span> cada número
+        </h2>
+
+        <div class="informacoes">
+
+            <div class="box-info">
+<div class="pix-box">
+
+    <span class="pix-titulo">
+        Chave Pix
+    </span>
+
+    <span id="pix">
+        pontetriangulo@gmail.com
+    </span>
+
+    <button id="copiarPix">
+        Copiar
+    </button>
+
+</div>
+
+
+                <h3 id="vendidos">
+                    0
+                </h3>
+
+                <p>Vendidos</p>
+<div 
+
+            </div>
+
+            <div class="box-info">
+
+                <h3 id="disponiveis">
+                    550
+                </h3>
+
+                <p>Disponíveis</p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Barra de Pesquisa -->
+
+    <section class="pesquisa">
+
+        <input
+            type="text"
+            id="buscar"
+            placeholder="Pesquisar número ou comprador..."
+        >
+
+    </section>
+
+    <!-- Botões -->
+
+    <section class="botoes">
+
+        <button id="todos">
+            Todos
+        </button>
+
+        <button id="livres">
+            Disponíveis
+        </button>
+
+        <button id="vendidosBtn">
+            Vendidos
+        </button>
+
+        <button id="sortear">
+            🎉 Sortear
+        </button>
+
+    </section>
+
+    <!-- Grid da Rifa -->
+
+    <section id="grade" class="grade">
+
+        <!-- Os 550 números serão criados pelo JavaScript -->
+
+    </section>
+
+</div>
+
+<!-- Modal -->
+
+<div class="modal" id="modal">
+
+    <div class="janela">
+
+        <h2 id="numeroSelecionado">
+            Número
+        </h2>
+
+        <label>
+
+            Nome
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome do comprador"
+            >
+
+        </label>
+
+        <label>
+
+            Contato
+
+            <input
+                type="text"
+                id="contato"
+                placeholder="(00) 00000-0000"
+            >
+
+        </label>
+
+        <label>
+
+            Vendido por
+
+            <input
+                type="text"
+                id="vendedor"
+                placeholder="Nome do vendedor"
+            >
+
+        </label>
+
+        <div class="acoes">
+
+            <button id="salvar">
+                Marcar como vendido
+            </button>
+
+            <button id="liberar">
+                Liberar Número
+            </button>
+
+            <button id="fechar">
+                Cancelar
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
